@@ -1,0 +1,24 @@
+USER REQUIREMENTS FOR PRODUCT SPECIFICATIONS API
+
+Project: Product Specifications API System
+Folder: /home/pandson/echo-architect-artifacts/product-specs-api-103020252331
+
+CORE REQUIREMENTS:
+1. Expose an API for accessing product specifications from database
+2. Product data includes: product name, category, brand, and other flexible attributes
+3. Data will be in JSON format with flexible schema
+4. Create sample data and save it in DynamoDB database
+5. Trigger API endpoint to retrieve sample data
+
+TECHNICAL REQUIREMENTS:
+- Use AWS services (DynamoDB for database, API Gateway + Lambda for API)
+- Support flexible JSON schema for product specifications
+- Include sample data creation and retrieval functionality
+- API should be RESTful and well-documented
+
+DELIVERABLES:
+- Working API endpoints
+- DynamoDB table with sample data
+- Infrastructure as code (CDK)
+- API documentation
+- Sample API calls demonstration
